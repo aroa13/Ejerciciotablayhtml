@@ -1,0 +1,26 @@
+.tabla{
+	border: 2px solid black;
+	font-weight: bold;
+}
+.tabla td{
+	border: 1px solid black;
+}
+
+#Celda1{
+	text-align: center;
+	background-color: green;	
+}
+
+#Celda2{
+	background-color: blue;
+}
+
+#Celda6{
+	background-color: pink;
+	text-align: right;    
+	vertical-align: bottom;
+}
+
+.rojo{
+	color: red;
+}
